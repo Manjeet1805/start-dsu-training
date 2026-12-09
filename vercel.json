@@ -30,7 +30,43 @@
   ],
   "rewrites": [
     {
-      "source": "/v:path",
+      "source": "/v1",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/v2",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/v3",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/v4",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/v5",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/v6",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/v7",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/v8",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/v9",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/v10",
       "destination": "/index.html"
     }
   ]
